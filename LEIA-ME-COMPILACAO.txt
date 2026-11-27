@@ -1,0 +1,31 @@
+AUTOVÍDEO AFILIADO 1.4 — PROJETO ANDROID PARA COMPILAÇÃO
+
+O QUE ESTÁ NESTE PACOTE
+- Projeto Android Studio (aplicativo Android com WebView).
+- A tela web versão 1.4 com tutorial foi colocada em app/src/main/assets/index.html.
+- Configuração Gradle e fluxo GitHub Actions para gerar APK de teste.
+
+OPÇÃO A — COMPILAR NO ANDROID STUDIO (COMPUTADOR)
+1. Instale o Android Studio e, pelo SDK Manager, instale Android SDK Platform 35 e Build-Tools.
+2. Extraia este ZIP para uma pasta do computador.
+3. Abra o Android Studio > Open e selecione a pasta AutoVideo-Afiliado-1.4-Android (a pasta que contém settings.gradle).
+4. Aguarde a sincronização Gradle e aceite instalar componentes solicitados.
+5. Se o Android Studio avisar que falta Gradle Wrapper, abra o terminal do Android Studio na pasta do projeto e execute: gradle wrapper --gradle-version 8.9
+   (isso exige Gradle 8.9 instalado no computador; depois reabra/sincronize o projeto).
+6. Para gerar APK: Build > Build Bundle(s) / APK(s) > Build APK(s).
+7. O APK de teste ficará em: app/build/outputs/apk/debug/app-debug.apk
+8. Transfira o APK ao Android e instale. Para instalação, talvez seja necessário permitir instalação pelo gerenciador de arquivos usado.
+
+OPÇÃO B — COMPILAR PELA NUVEM (SEM ANDROID STUDIO NO CELULAR)
+1. Crie/entre em uma conta GitHub e crie um repositório novo.
+2. Envie todos os arquivos e pastas deste ZIP para a raiz do repositório (incluindo a pasta oculta .github).
+3. Abra a aba Actions do repositório e selecione “Compilar APK Android”.
+4. Toque em Run workflow e aguarde terminar com sucesso.
+5. Abra a execução concluída e baixe o artefato “AutoVideo-Afiliado-1.4-debug”. Dentro dele estará app-debug.apk.
+
+IMPORTANTE
+- Este projeto gera um APK DEBUG para testes, não um APK de publicação assinado.
+- Não é possível compilar APK diretamente no Android Studio instalado no celular; Android Studio é para computador. Para usar somente o celular, prefira a opção GitHub Actions pelo navegador.
+- A tela web é empacotada localmente no APK. Recursos que dependem de internet continuam dependendo de conexão e das configurações externas necessárias.
+- Antes de distribuir publicamente, é necessário revisar permissões, política de privacidade, links externos e gerar uma versão release assinada.
+- O projeto foi preparado a partir do HTML 1.4 disponível. Não substitui um projeto Android anterior que contenha integrações nativas não presentes nesse HTML.
